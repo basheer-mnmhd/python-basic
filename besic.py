@@ -46,5 +46,38 @@
 # }
 # print(type(a))
 
+# def abcd(*a):
+#   print(a)
+
+#   abcd(1,2,3,4,5,6,7,8,9,10)
+
+
+# def abcd(*a):
+#   sum=0
+#   for i in a:
+#     sum+=i
+#     return sum
+
+#   print(abcd(1,2,3,4,5,6,7,8,9,10))
+
+# def details(**n):
+#     print(n)
+#     print(n.items())
+#     for i,j in n.items():
+#       print(i,j)
+
+#       details(name="bashii",age="21",place="mlp",state="kerala")
+
+def details(a,*args,**kwargs):
+    print(a)
+    print(args)
+    print(kwargs)
+
+details(1,2,3,4,5,6,7,8,9,10,name="bashii",age="21",place="mlp",state="kerala")
+
+
+
+
+
 
 
