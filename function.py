@@ -96,34 +96,54 @@
 # num()
 
 
-def abcd(*a):
-  print(a)
+# def abcd(*a):
+#   print(a)
 
-abcd(1,2,3,4,5,6,7,8,9,10)
+# abcd(1,2,3,4,5,6,7,8,9,10)
 
 
-def abcd(*a):
-  sum=0
-  for i in a:
-    sum+=i
-    return sum
+# def abcd(*a):
+#   sum=0
+#   for i in a:
+#     sum+=i
+#     return sum
 
-print(abcd(1,2,3,4,5,6,7,8,9,10))
+# print(abcd(1,2,3,4,5,6,7,8,9,10))
 
-def details(**n):
-    print(n)
-    print(n.items())
-    for i,j in n.items():
-      print(i,j)
+# def details(**n):
+#     print(n)
+#     print(n.items())
+#     for i,j in n.items():
+#       print(i,j)
 
-details(name="bashii",age="21",place="mlp",state="kerala")
+# details(name="bashii",age="21",place="mlp",state="kerala")
 
-def details(a,*args,**kwargs):
-    print(a)
-    print(args)
-    print(kwargs)
+# def details(a,*args,**kwargs):
+#     print(a)
+#     print(args)
+#     print(kwargs)
 
-details(1,2,3,4,5,6,7,8,9,10,name="bashii",age="21",place="mlp",state="kerala")
+# details(1,2,3,4,5,6,7,8,9,10,name="bashii",age="21",place="mlp",state="kerala")
+
+# def even():
+#     for i in range(1,11):
+#         if i%2==0:
+#             print(i)
+# even()
+
+
+def abcd(n):
+    odd_sum=0
+    even_sum=0
+    for i in range(1,n+1):
+        if i%2==0:
+            even_sum+=i
+
+    else:
+        odd_sum+=i
+    print("odd sum=",odd_sum)
+    print("even sum=",even_sum)
+abcd(20)
 
 
 
